@@ -9,3 +9,5 @@ plotly
 kaleido
 
 scipy
+
+matplotlib
